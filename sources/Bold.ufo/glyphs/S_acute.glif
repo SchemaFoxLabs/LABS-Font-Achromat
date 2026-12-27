@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sacute" format="2">
+  <advance width="573"/>
+  <unicode hex="015A"/>
+  <outline>
+    <component base="S"/>
+    <component base="acute.case" xOffset="101" yOffset="198"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>101</integer>
+        <integer>198</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="346"/>
+  <unicode hex="012A"/>
+  <outline>
+    <component base="I"/>
+    <component base="macron.case" xOffset="-40" yOffset="133"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>-40</integer>
+        <integer>133</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

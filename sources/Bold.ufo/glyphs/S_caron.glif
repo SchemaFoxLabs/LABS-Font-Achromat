@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scaron" format="2">
+  <advance width="573"/>
+  <unicode hex="0160"/>
+  <outline>
+    <component base="S"/>
+    <component base="caron.case" xOffset="104" yOffset="210"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>104</integer>
+        <integer>210</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

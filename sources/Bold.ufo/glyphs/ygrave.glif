@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ygrave" format="2">
+  <advance width="467"/>
+  <unicode hex="1EF3"/>
+  <outline>
+    <component base="y"/>
+    <component base="grave" xOffset="60" yOffset="11"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>60</integer>
+        <integer>11</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

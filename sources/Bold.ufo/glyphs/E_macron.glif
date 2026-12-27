@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacron" format="2">
+  <advance width="602"/>
+  <unicode hex="0112"/>
+  <outline>
+    <component base="E"/>
+    <component base="macron.case" xOffset="110" yOffset="133"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>110</integer>
+        <integer>133</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

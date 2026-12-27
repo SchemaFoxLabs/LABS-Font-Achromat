@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Amacron" format="2">
+  <advance width="560"/>
+  <unicode hex="0100"/>
+  <outline>
+    <component base="A"/>
+    <contour>
+      <point x="179" y="830" type="line"/>
+      <point x="179" y="772" type="line"/>
+      <point x="363" y="772" type="line"/>
+      <point x="392" y="800" type="line"/>
+      <point x="363" y="830" type="line"/>
+    </contour>
+  </outline>
+</glyph>

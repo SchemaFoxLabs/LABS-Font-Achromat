@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 370" width="420" height="370" fill="none" stroke="#101617" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <title>Achromat</title>
+  <desc>Achromat project logo by AliceTuna. See LOGO-LICENSE.md for permitted uses.</desc>
+  <g id="rectangular-concave">
+    <path d="M82.542,47.844 Q50.251,160.47 68.661,277.611 L210.147,303.859 L165.774,310.964 L24.831,287.433 L68.661,277.611"/>
+    <path d="M42.162,68.654 Q58.475,157.985 24.831,287.433 M42.162,68.654 L82.542,47.844 L115.72,62.475"/>
+  </g>
+  <g transform="translate(207 161) rotate(-17.6895)">
+    <ellipse id="front-convex" cx="-8.0384" cy="0" rx="73.2997" ry="113.6857"/>
+    <path id="near-rim" d="M-43.3124,0 A50.0111 79.0679 0 0 0 10.525,78.8361"/>
+    <g id="rays">
+      <path d="M10.525,-78.8361 L202.9416,14.9789"/>
+      <path d="M10.525,78.8361 L202.9416,-14.9789"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="458"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="64" y="287" type="line"/>
+      <point x="64" y="223" type="line"/>
+      <point x="394" y="223" type="line"/>
+      <point x="394" y="287" type="line"/>
+    </contour>
+    <contour>
+      <point x="230" y="163" type="line"/>
+      <point x="176" y="109" type="line"/>
+      <point x="229" y="57" type="line"/>
+      <point x="282" y="111" type="line"/>
+    </contour>
+    <contour>
+      <point x="230" y="453" type="line"/>
+      <point x="176" y="399" type="line"/>
+      <point x="229" y="347" type="line"/>
+      <point x="282" y="401" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

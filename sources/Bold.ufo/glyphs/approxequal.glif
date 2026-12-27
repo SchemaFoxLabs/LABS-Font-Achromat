@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="approxequal" format="2">
+  <advance width="501"/>
+  <unicode hex="2248"/>
+  <outline>
+    <contour>
+      <point x="17" y="349" type="curve"/>
+      <point x="61" y="306" type="line"/>
+      <point x="158" y="376"/>
+      <point x="229" y="281"/>
+      <point x="327" y="267" type="curve" smooth="yes"/>
+      <point x="369" y="262"/>
+      <point x="409" y="275"/>
+      <point x="445" y="298" type="curve"/>
+      <point x="481" y="387" type="line"/>
+      <point x="398" y="367" type="line"/>
+      <point x="274" y="275"/>
+      <point x="163" y="509"/>
+    </contour>
+    <contour>
+      <point x="17" y="199" type="curve"/>
+      <point x="61" y="155" type="line"/>
+      <point x="188" y="229"/>
+      <point x="298" y="47"/>
+      <point x="445" y="158" type="curve"/>
+      <point x="482" y="237" type="line"/>
+      <point x="398" y="217" type="line"/>
+      <point x="272" y="124"/>
+      <point x="165" y="330"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

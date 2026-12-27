@@ -1,0 +1,5 @@
+At noon I left the small notebook on the windowsill. A narrow line of light fell across the page, just below the last word of a sentence. I moved the book a little to the left and the line slipped between two letters.
+
+I had written “parallel” twice. The first time, the two tall strokes leaned into each other. The second time, there was enough room between them to fit the tip of a pencil. I could read both. Only one made me stop.
+
+Later, in the terminal, I looked for a file called little-lens.txt. I knew the name by heart. Halfway down the list I found little-lens-old.txt, then little-lens-01.txt. The file I wanted was on the next line.

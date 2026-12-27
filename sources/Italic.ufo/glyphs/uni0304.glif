@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0304" format="2">
+  <unicode hex="0304"/>
+  <outline>
+    <contour>
+      <point x="-380" y="704" type="line"/>
+      <point x="-380" y="646" type="line"/>
+      <point x="-160" y="646" type="line"/>
+      <point x="-129" y="674" type="line"/>
+      <point x="-160" y="704" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

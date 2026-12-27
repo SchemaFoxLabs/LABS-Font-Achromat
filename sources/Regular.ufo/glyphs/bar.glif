@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar" format="2">
+  <advance width="310"/>
+  <unicode hex="007C"/>
+  <outline>
+    <contour>
+      <point x="188" y="760" type="line"/>
+      <point x="122" y="760" type="line"/>
+      <point x="122" y="-193" type="line" smooth="yes"/>
+      <point x="122" y="-229"/>
+      <point x="188" y="-230"/>
+      <point x="188" y="-193" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

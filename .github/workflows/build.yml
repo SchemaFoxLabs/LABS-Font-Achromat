@@ -1,0 +1,71 @@
+name: Build and verify Achromat
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Superseded commits do not need a second pair of hosted runners.
+concurrency:
+  group: achromat-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Verify / ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11.9"
+      - name: Install verified wheels
+        run: "python -m pip install --require-hashes --only-binary=:all: -r tools/requirements.lock"
+      - name: Compile from UFO and procedural sources
+        run: python -m tools.build --package
+      - name: Check native symbols, shaping, metrics and archive
+        run: python -m tools.check --package
+      - name: Compare WOFF2 symbol pairs in Chrome
+        run: python -m tools.check_web
+      - name: Match the reference release on the production platform
+        if: runner.os == 'Windows'
+        run: python -m tools.check --reference
+      - name: Inspect both families with Fontspector
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $zip = Join-Path $env:RUNNER_TEMP 'fontspector.zip'
+          $tools = Join-Path $env:RUNNER_TEMP 'fontspector'
+          Invoke-WebRequest 'https://github.com/fonttools/fontspector/releases/download/fontspector-v1.9.3/fontspector-1.9.3-x86_64-pc-windows-gnu.zip' -OutFile $zip
+          if ((Get-FileHash $zip).Hash -ne 'fed27e37f888bb49a5ecb2fc8a3ac80e36931b265a0031ba5ca549a70afddc5c') { throw 'Fontspector digest mismatch' }
+          Expand-Archive $zip $tools
+          $binary = Get-ChildItem $tools -Recurse -Filter fontspector.exe
+          python -m tools.inspect_fonts $binary.FullName
+      - name: Keep diagnostic reports even when checks fail
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Reports-${{ matrix.os }}
+          path: build/reports/
+          retention-days: 14
+      - name: Upload verified build without publishing a release
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Achromat-${{ matrix.os }}
+          retention-days: 14
+          compression-level: 0
+          path: |
+            build/*.zip
+            build/*.sha256
+          if-no-files-found: error

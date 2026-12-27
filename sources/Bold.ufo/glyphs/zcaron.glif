@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcaron" format="2">
+  <advance width="498"/>
+  <unicode hex="017E"/>
+  <outline>
+    <component base="z"/>
+    <component base="caron" xOffset="53" yOffset="-8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>53</integer>
+        <integer>-8</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

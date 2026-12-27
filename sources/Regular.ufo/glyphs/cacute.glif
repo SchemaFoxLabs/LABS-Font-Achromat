@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cacute" format="2">
+  <advance width="431"/>
+  <unicode hex="0107"/>
+  <outline>
+    <component base="c"/>
+    <component base="acute" xOffset="56" yOffset="-20"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>56</integer>
+        <integer>-20</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

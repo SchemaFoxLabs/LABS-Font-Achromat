@@ -1,0 +1,35 @@
+# Glyphs edited by hand in Fontra. denoise.py and cleanup_topology.py never touch these (one name per line).
+# 2026-12-06 proofreading pass
+H
+L
+M
+U
+W
+Y
+Z
+a
+b
+f
+h
+j
+k
+m
+n
+r
+t
+u
+v
+w
+x
+y
+z
+# 2026-12-06 earlier
+copyright
+trademark
+registered
+zero
+Lcaron
+Lcommaaccent
+Lslash
+dcaron
+question

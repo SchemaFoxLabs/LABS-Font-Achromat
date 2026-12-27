@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex.case" format="2">
+  <advance width="376"/>
+  <outline>
+    <contour>
+      <point x="126" y="594" type="curve" smooth="yes"/>
+      <point x="188" y="654" type="line"/>
+      <point x="251" y="594" type="line" smooth="yes"/>
+      <point x="275" y="570"/>
+      <point x="316" y="610"/>
+      <point x="292" y="634" type="curve" smooth="yes"/>
+      <point x="200" y="720" type="line"/>
+      <point x="174" y="720" type="line"/>
+      <point x="164" y="709" type="line"/>
+      <point x="84" y="634" type="line" smooth="yes"/>
+      <point x="60" y="610"/>
+      <point x="103" y="571"/>
+    </contour>
+  </outline>
+</glyph>

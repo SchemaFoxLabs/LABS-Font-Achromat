@@ -1,0 +1,52 @@
+<!doctype html>
+<meta charset="utf-8">
+<body>
+<script>
+const fonts = /*FONTS*/ {};
+const report = {browser: navigator.userAgent, loaded: [], comparisons: 0, errors: []};
+const canvas = document.createElement("canvas");
+canvas.width = 160;
+canvas.height = 56;
+const context = canvas.getContext("2d", {willReadFrequently: true});
+
+function pixels(text) {
+    context.clearRect(0, 0, canvas.width, canvas.height);
+    context.fillText(text, 5, 36);
+    return context.getImageData(0, 0, canvas.width, canvas.height).data;
+}
+
+async function test() {
+    for (const [name, encoded] of Object.entries(fonts)) {
+        const bytes = Uint8Array.from(atob(encoded), char => char.charCodeAt(0));
+        const face = await new FontFace("Proof", bytes).load();
+        document.fonts.add(face);
+        report.loaded.push(name);
+        // Include neighbours: matching a symbol in isolation misses kerning and rounding.
+        for (const size of [12, 13, 14, 16, 18, 24]) {
+            context.font = size + "px Proof";
+            for (const [first, second] of [
+                ["x-1", "x−1"], ["x=1", "x≈1"], ["a–b", "a—b"], ["0,1", "0‚1"],
+                ["5‰", "5‱"], ["ʻ", "ʼ"], ["‘", "’"], ["“", "”"], ["|", "¦"], ["·", " "],
+                ["x–1", "x−1"], ["x-1", "x–1"], ["`", "´"], ["⇒", "⇔"], ["÷", "+"],
+                // A2 must also read correctly without neighbouring letters.
+                ["-", "·"], ["-", "−"], ["-", "–"]
+            ]) {
+                const before = pixels(first);
+                const after = pixels(second);
+                report.comparisons++;
+                if (before.every((value, index) => value === after[index])) {
+                    report.errors.push({name, size, first, second});
+                }
+            }
+        }
+        document.fonts.delete(face);
+    }
+}
+
+test().catch(error => report.errors.push(String(error))).finally(() => {
+    const output = document.createElement("pre");
+    output.id = "result";
+    output.textContent = JSON.stringify(report);
+    document.body.replaceChildren(output);
+});
+</script>

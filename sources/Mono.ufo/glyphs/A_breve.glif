@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve" format="2">
+  <advance width="560"/>
+  <unicode hex="0102"/>
+  <outline>
+    <component base="A"/>
+    <contour>
+      <point x="390" y="886" type="curve"/>
+      <point x="356" y="911" type="line"/>
+      <point x="331" y="887" type="line"/>
+      <point x="331" y="883" type="line" smooth="yes"/>
+      <point x="332" y="811"/>
+      <point x="238" y="811"/>
+      <point x="239" y="883" type="curve" smooth="yes"/>
+      <point x="239" y="887" type="line"/>
+      <point x="214" y="911" type="line"/>
+      <point x="180" y="886" type="line"/>
+      <point x="177" y="875"/>
+      <point x="181" y="861"/>
+      <point x="184" y="849" type="curve" smooth="yes"/>
+      <point x="211" y="760"/>
+      <point x="326" y="741"/>
+      <point x="375" y="825" type="curve" smooth="yes"/>
+      <point x="385" y="841"/>
+      <point x="395" y="867"/>
+    </contour>
+  </outline>
+</glyph>

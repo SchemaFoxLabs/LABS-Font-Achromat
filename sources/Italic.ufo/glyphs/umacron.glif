@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron" format="2">
+  <advance width="542"/>
+  <unicode hex="016B"/>
+  <outline>
+    <component base="u"/>
+    <component base="macron" xOffset="72" yOffset="-87"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>72</integer>
+        <integer>-87</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

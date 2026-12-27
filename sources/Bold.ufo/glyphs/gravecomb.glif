@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <outline>
+    <contour>
+      <point x="-296" y="691" type="line"/>
+      <point x="-352" y="640" type="line"/>
+      <point x="-265" y="558" type="line"/>
+      <point x="-235" y="531"/>
+      <point x="-174" y="583"/>
+      <point x="-205" y="609" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

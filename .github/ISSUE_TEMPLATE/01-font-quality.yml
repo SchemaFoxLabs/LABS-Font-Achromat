@@ -1,0 +1,71 @@
+name: Font quality
+description: Report a shape, spacing, accent, missing character or rendering problem.
+title: "[Quality] "
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: What went wrong?
+      options:
+        - Shape or stroke weight
+        - Spacing or kerning
+        - Accents or line collisions
+        - Missing or ambiguous characters
+        - Clipping or faint pixels
+        - Monospace alignment
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: face
+    attributes:
+      label: Affected faces
+      multiple: true
+      options:
+        - Achromat Regular
+        - Achromat Bold
+        - Achromat Italic
+        - Achromat Mono Regular
+        - Achromat Mono Bold
+        - Achromat Mono Italic
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Font version and format
+      placeholder: "0.120, TTF or WOFF2 (unknown is fine)"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and application
+      placeholder: "Windows 11, Firefox 145"
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Exact text
+      description: Paste the shortest example. Keep combining marks and spaces intact.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Font size, zoom and display scaling
+      placeholder: "16 px, 100% zoom, 125% display scaling"
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what appeared instead?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot at original scale
+      description: Remove personal information and private paths before attaching files.

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minus" format="2">
+  <advance width="501"/>
+  <unicode hex="2212"/>
+  <outline>
+    <contour>
+      <point x="95" y="215" type="curve" smooth="yes"/>
+      <point x="395" y="215" type="line" smooth="yes"/>
+      <point x="448" y="217"/>
+      <point x="462" y="292"/>
+      <point x="406" y="295" type="curve" smooth="yes"/>
+      <point x="95" y="295" type="line" smooth="yes"/>
+      <point x="47" y="293"/>
+      <point x="46" y="217"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

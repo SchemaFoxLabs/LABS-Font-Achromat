@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="911"/>
+  <unicode hex="0126"/>
+  <outline>
+    <contour>
+      <point x="172" y="664" type="curve" smooth="yes"/>
+      <point x="175" y="600" type="line"/>
+      <point x="110" y="602" type="line" smooth="yes"/>
+      <point x="63" y="600"/>
+      <point x="62" y="525"/>
+      <point x="110" y="523" type="curve" smooth="yes"/>
+      <point x="175" y="525" type="line"/>
+      <point x="172" y="36" type="line" smooth="yes"/>
+      <point x="175" y="-11"/>
+      <point x="263" y="-11"/>
+      <point x="266" y="36" type="curve" smooth="yes"/>
+      <point x="263" y="310" type="line"/>
+      <point x="646" y="310" type="line"/>
+      <point x="645" y="29" type="line"/>
+      <point x="735" y="6" type="line"/>
+      <point x="737" y="525" type="line"/>
+      <point x="802" y="523" type="line" smooth="yes"/>
+      <point x="850" y="525"/>
+      <point x="851" y="600"/>
+      <point x="802" y="602" type="curve" smooth="yes"/>
+      <point x="737" y="600" type="line"/>
+      <point x="740" y="654" type="line" smooth="yes"/>
+      <point x="737" y="700"/>
+      <point x="647" y="701"/>
+      <point x="644" y="654" type="curve" smooth="yes"/>
+      <point x="647" y="600" type="line"/>
+      <point x="263" y="600" type="line"/>
+      <point x="266" y="664" type="line" smooth="yes"/>
+      <point x="263" y="711"/>
+      <point x="175" y="711"/>
+    </contour>
+    <contour>
+      <point x="647" y="525" type="line"/>
+      <point x="647" y="390" type="line"/>
+      <point x="263" y="390" type="line"/>
+      <point x="263" y="525" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.85,0.2,1</string>
+    </dict>
+  </lib>
+</glyph>

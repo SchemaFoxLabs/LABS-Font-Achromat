@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciitilde" format="2">
+  <advance width="664"/>
+  <unicode hex="007E"/>
+  <outline>
+    <contour>
+      <point x="57" y="149" type="line"/>
+      <point x="214" y="149" type="line"/>
+      <point x="214" y="282" type="line"/>
+      <point x="342" y="282" type="line"/>
+      <point x="342" y="149" type="line"/>
+      <point x="535" y="149" type="line"/>
+      <point x="535" y="282" type="line"/>
+      <point x="607" y="282" type="line"/>
+      <point x="607" y="361" type="line"/>
+      <point x="449" y="361" type="line"/>
+      <point x="449" y="228" type="line"/>
+      <point x="428" y="228" type="line"/>
+      <point x="428" y="361" type="line"/>
+      <point x="128" y="361" type="line"/>
+      <point x="128" y="228" type="line"/>
+      <point x="57" y="228" type="line"/>
+    </contour>
+  </outline>
+</glyph>

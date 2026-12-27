@@ -1,0 +1,64 @@
+name: Compatibility
+description: Report installation, style selection, web loading, embedding or export problems.
+title: "[Compatibility] "
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: What went wrong?
+      options:
+        - Installation or font discovery
+        - Wrong family, style or weight
+        - Browser loading or fallback
+        - Terminal or editor alignment
+        - PDF, print or embedding
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: face
+    attributes:
+      label: Affected faces
+      multiple: true
+      options:
+        - Achromat Regular
+        - Achromat Bold
+        - Achromat Italic
+        - Achromat Mono Regular
+        - Achromat Mono Bold
+        - Achromat Mono Italic
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Font version and format
+      placeholder: "0.120, TTF or WOFF2 (unknown is fine)"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and application
+      placeholder: "Windows 11, Firefox 145"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include how you installed or loaded the font. For web issues, include a minimal CSS example.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what appeared instead?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Error messages or screenshots
+      description: Remove personal information and private paths before attaching files.

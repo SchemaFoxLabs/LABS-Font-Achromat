@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ubreve" format="2">
+  <advance width="591"/>
+  <unicode hex="016D"/>
+  <outline>
+    <component base="u"/>
+    <component base="breve" xOffset="89" yOffset="-27"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.achromat.composed</key>
+      <array>
+        <integer>89</integer>
+        <integer>-27</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>
