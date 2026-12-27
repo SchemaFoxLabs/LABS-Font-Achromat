@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import hashlib
 import os
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
@@ -33,6 +34,13 @@ def build_fonts(directory, epoch):
     return files
 
 
+def offline_readme(data):
+    # Unwrap only pinned images whose click target is the matching local PNG.
+    return re.sub(
+        rb'\[(!\[[^\]]+\])\(https://cdn\.jsdelivr\.net/gh/SchemaFoxLabs/LABS-Font-Achromat@'
+        rb'[0-9a-f]{64}/(\w+\.png)\)\]\(\2\)', rb'\1(\2)', data)
+
+
 def package(directory, files, epoch):
     date = datetime.fromtimestamp(epoch, timezone.utc)
     archive = directory / f"Achromat-Family-{family.VERSION}-EA.zip"
@@ -45,7 +53,10 @@ def package(directory, files, epoch):
             entry = ZipInfo(path.name, date.timetuple()[:6])
             entry.create_system = 3
             entry.external_attr = 0o100644 << 16
-            output.writestr(entry, path.read_bytes(), compress_type=ZIP_DEFLATED)
+            data = path.read_bytes()
+            if path.name == "README.md":
+                data = offline_readme(data)
+            output.writestr(entry, data, compress_type=ZIP_DEFLATED)
     digest = hashlib.sha256(archive.read_bytes()).hexdigest()
     checksum = archive.with_suffix(".zip.sha256")
     checksum.write_bytes(f"{digest}  {archive.name}\n".encode())

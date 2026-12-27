@@ -191,15 +191,25 @@ def check(reference=False, package=False):
             require(path.read_bytes() == (ROOT / path.name).read_bytes(), path.name + ": reference mismatch")
         print(sha256(path.read_bytes()).hexdigest(), path.name)
     if package:
+        from tools.build import offline_readme
+
         archive = BUILD / f"Achromat-Family-{VERSION}-EA.zip"
         with ZipFile(archive) as bundle:
-            readme = (ROOT / "README.md").read_text(encoding="utf-8")
-            # Keep the same light plates in GitHub, offline readers and the ZIP.
-            embedded = re.findall(r'!\[[^\]]+\]\(([^)]+)\)', readme)
+            readme = (ROOT / "README.md").read_bytes().decode("utf-8")
+            # Check the public and offline paths independently of the packager.
             plates = ["Achromat", "Styles", "Specimen", "Reading", "Letterforms", "Spacing"]
-            require(embedded == [plate + ".png" for plate in plates] and
-                    not re.search(r'<(?:picture|source|img)\b', readme, re.I),
-                    "README must embed only the six light plates via Markdown")
+            embedded = re.findall(r'!\[[^\]]+\]\(([^)]+)\)', readme)
+            prefix = "https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@"
+            require(len(embedded) == len(plates) and not re.search(r'<(?:picture|source|img)\b', readme, re.I),
+                    "Expected six light README plates")
+            for url, plate in zip(embedded, plates):
+                filename = plate + ".png"
+                require(re.fullmatch(re.escape(prefix) + r'[0-9a-f]{64}/' + re.escape(filename), url)
+                        and f"({url})]({filename})" in readme, "Invalid image pin or link: " + filename)
+            offline = bundle.read("README.md").decode("utf-8")
+            require(re.findall(r'!\[[^\]]+\]\(([^)]+)\)', offline) == [name + ".png" for name in plates]
+                    and prefix not in offline,
+                    "Archived README must resolve all images offline")
             images = set(re.findall(r'(?<!!)\[[^\]]+\]\(([\w-]+\.png)\)', readme))
             require(images == {plate + suffix for plate in plates for suffix in (".png", "-dark.png")},
                     "README must link to both versions of each specimen")
@@ -207,7 +217,8 @@ def check(reference=False, package=False):
             expected = [path.name for path in outputs + docs]
             require(bundle.testzip() is None and sorted(bundle.namelist()) == sorted(expected), "Invalid EA archive")
             for path in outputs + docs:
-                require(bundle.read(path.name) == path.read_bytes(), path.name + ": archive mismatch")
+                data = offline_readme(path.read_bytes()) if path.name == "README.md" else path.read_bytes()
+                require(bundle.read(path.name) == data, path.name + ": archive mismatch")
         require(archive.with_suffix(".zip.sha256").read_text().split()[0] ==
                 sha256(archive.read_bytes()).hexdigest(), "Bad archive checksum")
 

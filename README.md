@@ -1,6 +1,6 @@
 # Achromat
 
-![Achromat on drafting guides. Pass through the views to find the feelings in life.](Achromat.png)
+[![Achromat on drafting guides. Pass through the views to find the feelings in life.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Achromat.png)](Achromat.png)
 
 **Early Access · 0.120** — Achromat and Achromat Mono each include Regular,
 Bold and Italic for desktop and web. The fonts cover Latin and Greek text.
@@ -10,11 +10,11 @@ in a layout where line breaks matter, keep a copy of the version you tested.
 Replace earlier studies before comparing the fonts. The default line height
 has changed from 1.65 to 1.50 em. For stacked accents, keep 1.65 or more.
 
-![Regular, Bold and Italic: Light at noon in Achromat and readFile(01) in Achromat Mono.](Styles.png)
+[![Regular, Bold and Italic: Light at noon in Achromat and readFile(01) in Achromat Mono.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Styles.png)](Styles.png)
 
 ## Reading specimen
 
-![A line of light, the word parallel and three similar filenames. The paragraphs use Regular, Italic and Mono Regular.](Specimen.png)
+[![A line of light, the word parallel and three similar filenames. The paragraphs use Regular, Italic and Mono Regular.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Specimen.png)](Specimen.png)
 
 [Read as plain text](Specimen.txt) · [Open the specimen files](#specimen-files)
 
@@ -35,7 +35,7 @@ not reading speed or comfort.
   changes the spacing in `readFile`: 25 units more before the F and 8 fewer
   after it. The spelling stays the same.
 
-![Advance guides around 11 and 88, plain and accented n, and readFile with ss01 off and on.](Reading.png)
+[![Advance guides around 11 and 88, plain and accented n, and readFile with ss01 off and on.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Reading.png)](Reading.png)
 
 ## When to use another face
 
@@ -119,7 +119,7 @@ round and the right foot ends in an angled cut. The tail of `a` echoes
 the longer stroke of `Q`. The handwritten master survives in the motto
 above the wordmark; it is not part of the six-face release.
 
-![Regular: the feet of A, the tails of a and Q, and the distinction between zero and O.](Letterforms.png)
+[![Regular: the feet of A, the tails of a and Q, and the distinction between zero and O.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Letterforms.png)](Letterforms.png)
 
 A short diagonal inside `0` distinguishes it from `O` without crossing the
 whole counter. At small sizes that mark has fewer pixels to work with.
@@ -140,7 +140,7 @@ crossbar of `t` came close to the bowl of `a`, so the pair gained space.
 In Mono the gap was wide, so the crossbar grew toward the `a` while
 both cells stayed fixed.
 
-![Regular and Mono at in versions 0.117, 0.118 and 0.119. The guides mark the full advance.](Spacing.png)
+[![Regular and Mono at in versions 0.117, 0.118 and 0.119. The guides mark the full advance.](https://cdn.jsdelivr.net/gh/SchemaFoxLabs/LABS-Font-Achromat@1a594fee3e1046d43480820a12b01d2e461200a6a17d4d87309f962d6fc8fe8d/Spacing.png)](Spacing.png)
 
 Nearest horizontal ink gap in `at`, in font units (1,000 per em):
 

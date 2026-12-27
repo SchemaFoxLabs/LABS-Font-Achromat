@@ -47,6 +47,11 @@ and twelve PNG specimens. It does not regenerate artwork or include the logo. Ke
 the original line endings of these inputs. Changing a document changes
 the archive checksum but not the fonts.
 
+README images use jsDelivr URLs pinned to the commit containing the PNGs.
+When changing artwork, commit the files first, then update the image URLs
+to that full commit ID. Keep the enclosing links relative to the repository.
+The packager converts those embeds to local images for offline reading.
+
 CI uses hosted runners with read-only repository permissions. Windows is
 the binary reference; Linux runs the functional checks. Compare the printed
 hashes before claiming cross-platform byte identity. Workflow artifacts
